@@ -6,7 +6,7 @@ There are multiple valid ways to play GoG. The main theme of all rulesets is lim
 
 See below for rulesets.
 
-### Gates of the Garden (GotG) (2024-)
+### Garden of Grind (GoG) (2024-)
 
 --------------------------------------
 
@@ -16,7 +16,7 @@ Applies for new run starting May 3rd 2024! Thanks to `nzbasic` (Discord) for wri
     - https://github.com/GTNewHorizons/Hodgepodge/pull/358
     - You can easily download the jar at this release tag https://github.com/nzbasic/Hodgepodge/releases/tag/Skygate
     - This removes world gen on a code level, allowing us to keep biomes and making modded dimensions empty
-2. **Config changes. Make sure to launch the instance at least once to generate all configs!**
+2. **Config changes.** If the configs don't exist for some reason, launch the instance at least once.
     - `GregTech/Worldgeneration.cfg`
         - Under `endasteroids`, set:
             - `B:generateEndAsteroids=false`
@@ -24,61 +24,43 @@ Applies for new run starting May 3rd 2024! Thanks to `nzbasic` (Discord) for wri
         - Under the `tweaks` section, add the following three settings:
             - `B:disableChunkTerrainGeneration=true`
             - `B:disableWorldTypeChunkPopulation=true`
-            - `B:disableModdedChunkPopulation=false` (this allows us to generate chaos island for chaos crystals)
-    - `Natura.cfg`
-        - Under `disabler`, set:
-            - `B:"Generate Ash Clouds"=false`
-            - `B:"Generate Dark Clouds"=false`
-            - `B:"Generate Overworld Clouds"=false`
-            - `B:"Generate Sulfur Clouds"=false`
-            - `B:"Generate Thornvines"=false`
-    - `Thaumcraft.cfg`
-        - Under `world_generation`, set:
-            - `B:generate_aura_nodes=false`
-            - `B:generate_structures=false`
-    - `TinkersConstruct.cfg`
-        - Under `dimblacklist`, set:
-            - `B:slimeIslGenDim0=false`
-    - `witchery.cfg`
-        - Under `general`, set:
-            - `B:GenerateCovens=false`
-            - `B:GenerateHobgoblinHuts=false`
-            - `B:GenerateShacks=false`
-            - `B:GenerateWickerMen=false`
-            - `B:GenerateWitchHuts=false`
-        - Make sure you leave `B:GenerateApothecaries=true`. Apothecary villagers don’t spawn if this is false, which prevents clay trade for bypassing RC tank.
+            - `B:disableModdedChunkPopulation=true`
+        - This disables basically everything (structures, poi's, blocks, etc.) that mods can generate, allowing us to skip toggling configs in most of the other mods.
+        - During the later parts of the pack, `B:disableModdedChunkPopulation` will be turned back off so the Chaos Island can generate. That is *very* far off, so keep it true.
 3. **Generate world normally**
     - You don't have to turn "generate structures" off!
-4. **Questbook allowed**
+4. **difficulty=hard**
+    - This makes Thaumcraft Champions spawn 3% of the time. On Normal they spawn 1% of the time, and 0% on Easy.
+        - If you want to min-max, they have a further +2% to spawn if in a biome with the 'Spooky' tag.
+6. **Questbook allowed**
     - You need this for bee start:
         - For bee start, make a scoop and get bee coins. You can use these to trade for two hives. If the hives do not drop a princess and a drone (needed for the next step of QB bees), reset to a backup. After you clear the princess/drone boundary, breed carefully (eg gentle frames) until you can get to alveary swarmer, which lets you generate new ignobles. After this, work towards Botania Hiveacynth, which will unlock new bees for you.
     
-#### Run-Specific Rules. You do not have to follow these if you decide not to.
+### Run-Specific Rules. You do not have to follow these if you decide not to.
 
-Feel free to break these rules for your own run, this is just what we did for GotG run. We modify some rules further to increase difficulty.
+Feel free to break these rules for your own run, this is just what we did for our GoG run, the Gates of the garden run. We modified some rules further to increase difficulty.
 
-5. **Opening questbook lootbags is banned.**
-6. **Non-OW dimensions may be used only for questbook progression (This was a flawed rule as several dimensions are required for progression.)**
+1. **Opening questbook lootbags is banned.**
+2. **Non-OW dimensions may be used only for questbook progression (This was a flawed rule as several dimensions are required for progression.)**
     - Anything that relies on the dim to do something not possible in the same tier at OW is banned, including but not limited to:
         - Bee breeding (nether dimensions, hellish, space bees)
         - Mob farming (kobold farming in TF)
         - Dragon's Breath from Ender Dragon in end dimension (OW Ender Dragon is fine and required progression)
-7. **Use questbook to get flawless diamond**
+3. **Use questbook to get flawless diamond**
     - As a result of our earlier rule, we cannot breed Diamond bee until much later (EV+ biome change) as we require a nether biome. But flawless diamond is required to enter HV. So we are allowed to do the Questbook trade for diamond ore, which lets us make the MV lathe for HV circuit progression.
     - (NOTE: We collected all questbook rewards anyway (except lootbags), so this isn't really a new allowance for us, just noting it for min questbook runs that also ban non-OW dims.)
-7. **Exceptions to rule 6**
+4. **Exceptions to rule 6**
     - Convocation of the Damned is blacklisted from working in the OW, so we are allowed to do it in another dimension.
     - To get Barnarda C Sapling, you need to first breed the Treetwister trait onto a bee and then apply it to a sapling in a "magically active dimension" which right now means Spectre, Bedrock, Last Millenium, or Pocket Plane dimensions.
     - Since Chaos Crystal is needed for stargate, you are allowed to travel to the end and kill the Chaos Dragon for Chaos Crystals. Due to earlier config it should be the only thing that generates in the end.
-8. **OW void rules**
+5. **OW void rules**
     - For our run, we banned overworld void pumping (as this makes oil trivial), but allowed overworld void mining (ZPM+).
-9. **Savescumming is allowed**
+6. **Savescumming is allowed**
     - Do RNG task, check outcome, restore backup if failed
-10. **difficulty=hard**
-11. **Worldedit is allowed**
+7. **Worldedit is allowed**
     - We initially tried to do Schematica only, as this takes from player inventory, but it doesn't support microblocks. This was burning out our builders so we voted that it would be allowed.
     - Note that normal stargate rules allow Worldedit for cosmetic purposes: https://docs.google.com/document/d/1Iww1FNLkCuun6s6LW7Q6_1Z1aldtxYeRxYOeq_P-vK8/edit
-12. **Pollution off**
+8. **Pollution off**
 
 ### Manual Garden of Grind (MGoG) (2022-2024)
 
