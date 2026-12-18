@@ -12,21 +12,22 @@ See below for rulesets.
 
 Applies for new run starting May 3rd 2024! Thanks to `nzbasic` (Discord) for writing a mixin to remove world gen. The benefit of this new mixin is that it allows us to travel to other dims (yay no more OW skybox), and not be stuck with a single biome. **With these rules Stargate is possible!!**
 
-1. **Ensure using a Hodgepodge version after this commit. (If you are on 2.6.1 or later version of GTNH, you can completely ignore this)**
+1. **If using an older version of GTNH, update Hodgepodge to a version after this commit.**
+    - Versions of GTNH 2.6.1 and above ship with this included.
     - https://github.com/GTNewHorizons/Hodgepodge/pull/358
-    - You can easily download the jar at this release tag https://github.com/nzbasic/Hodgepodge/releases/tag/Skygate
+        - You can easily download the first jar with it at this release tag: https://github.com/nzbasic/Hodgepodge/releases/tag/Skygate
     - This removes world gen on a code level, allowing us to keep biomes and making modded dimensions empty
 2. **Config changes.** If the configs don't exist for some reason, launch the instance at least once.
     - `GregTech/Worldgeneration.cfg`
         - Under `endasteroids`, set:
             - `B:generateEndAsteroids=false`
     - `hodgepodge.cfg`
-        - Under the `tweaks` section, add the following three settings:
+        - Under the `tweaks` section, toggle or add the following three settings:
             - `B:disableChunkTerrainGeneration=true`
             - `B:disableWorldTypeChunkPopulation=true`
             - `B:disableModdedChunkPopulation=true`
         - This disables basically everything (structures, poi's, blocks, etc.) that mods can generate, allowing us to skip toggling configs in most of the other mods.
-        - During the later parts of the pack, `B:disableModdedChunkPopulation` will be turned back off so the Chaos Island can generate. That is *very* far off, so keep it true.
+            - During the later parts of the pack, `B:disableModdedChunkPopulation` will be turned back off so the Chaos Island can generate. That is *very* far off, so keep it true.
 3. **Generate world normally**
     - You don't have to turn "generate structures" off!
 4. **difficulty=hard**
@@ -86,7 +87,7 @@ Feel free to break these rules for your own run, this is just what we did for ou
     - Note that “Grassland” counts as “Plains” for the purposes of Rural bee
 4. **Dimension: overworld**
 5. **No going to dims outside overworld. This means no rockets, TF, etc.**
-5. **difficulty=hard**
+6. **difficulty=hard**
     - This is recommended regardless, as it increases the Thaumcraft champion spawn chance from 1% to 3%.
 7. **Questbook allowed**
     - You need this for three items and bee start:
