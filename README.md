@@ -21,6 +21,7 @@
 
 ### Primary Maintainers
 OrderedSet (`.order` on discord)
+LazyFlesh (`lazyflesh` on discord)
 
 ### Reaching LV Flowchart
 
